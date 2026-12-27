@@ -1,5 +1,7 @@
 # benben-pet · 笨笨桌宠
 
+![benben-pet poses](docs/showcase.png)
+
 A Windows desktop pet companion for an AI assistant, built as a native
 WinForms app (no WebView, no Electron). Benben lives on your desktop or
 inside the assistant's window, reacts to what the assistant is doing, and
